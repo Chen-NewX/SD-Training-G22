@@ -3,3 +3,9 @@ node_modules/
 *.key
 .tmp/
 dist/
+node_modules/
+dist/
+*.db
+*.db-shm
+*.db-wal
+.trace-iter
