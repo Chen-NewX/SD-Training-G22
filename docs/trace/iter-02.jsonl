@@ -97,3 +97,4 @@
 {"t":"2026-12-31T02:01:03.850Z","iter":2,"who":"system","kind":"verify","cmd":"ac-coverage --iter 2","result":"green","waived":0,"h":"f4e8182ef702f40e"}
 {"t":"2026-12-31T02:01:05.415Z","iter":2,"who":"agent","kind":"event","text":"第 2 轮覆盖 AC-2.1/2.2/2.3。变异验证做了两处：将 `passThreshold` 从 3 改成 2，以及将匹配判断从 `includes` 改成 `===`；两处都使 AC-2.2 变红。`node tools/ac-coverage.mjs --iter 2` 已全部通过（0 个硬问题，仅有 W2 提醒：单位测试不替代验收），`pnpm verify` 的 11 个测试全部通过。","h":"efe59ef01ae853f2"}
 {"t":"2026-12-31T02:02:24.012Z","iter":2,"who":"system","kind":"verify","cmd":"ac-coverage --iter 2","result":"green","waived":0,"h":"68fd33f0f6b26640"}
+{"t":"2026-12-31T02:07:32.916Z","iter":2,"who":"system","kind":"verify","cmd":"ac-coverage --iter 2","result":"green","waived":0,"h":"e1cf8e738cca4ca3"}
