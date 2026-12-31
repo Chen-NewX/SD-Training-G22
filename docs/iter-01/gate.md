@@ -115,6 +115,8 @@
    | 实体 `Item`（name、category、pickupLocation、pickupTime、featurePoints、status） | AC-1.1 | 无唯一约束、无外键 | 拾到者登记 |
    | `status` 默认「在册」 | AC-1.1、AC-1.3 | 无 | —— |
 
+   **AC 负责人认领**：AC-1.1、AC-1.2 → 陈新科；AC-1.3 → 张亿轩。
+
 ### B3 批准
 
 > 这一行**只能由学生在 pi 里输 `/approve` 生成**，AI 自己写出来无效。
